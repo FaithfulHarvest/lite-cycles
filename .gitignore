@@ -187,3 +187,5 @@ output/
 results/
 temp/
 tmp/ 
+# local virtualenvs
+venv*/
